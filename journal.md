@@ -27,7 +27,7 @@ Let's start drawing!
 
 For the display, I'll have to make my own drawing, footprint, and 3D Model. I'll use this [listing](https://www.aliexpress.us/item/3256811856877476.html) for it's dimming pin and the 4 mounting holes.
 
-## December 20th, 2026 - 5 hours
+## December 20th, 2026 - 6 hours
 
 Today, I finished all of the screen stuff for KiCAD. It took a long time because this was my first time drawing on KiCAD
 
@@ -55,18 +55,22 @@ I want to save power by not having the screen on all the time, so I'll make the 
 
 Ideally, I'd be able to avoid the boot pins, but I can't because of the limited GPIO.
 
-
-
 |XIAO Pins|Module Pins|Notes|
 |---------|-----------|-----|
-|D0       ||Boot|
-|D1       |Button 1   |
-|D2       |Button 2|
-|D3       |Button 3|
-|D4       ||
-|D5       ||
-|D6       ||
-|D7       ||
-|D8       ||Boot|
-|D9       ||Boot|
-|D10      ||
+|D0       |Unused     |Boot |
+|D1       |Button 1   |     |
+|D2       |Button 2   |     |
+|D3       |Button 3   |     |
+|D4       |LCD RES    |     |
+|D5       |LCD BLK    |     |
+|D6       |LCD DC     |     |
+|D7       |Buzzer     |     |
+|D8       |LCD SCL    |Boot |
+|D9       |LCD CS     |Boot |
+|D10      |LCD SDA    |     |
+
+![schematic]()
+
+## December 21st, 2026 - 1 hour
+I've laid out all the parts. I would want it to be fairly symme now it's time for routing!
+![PCB](/assets/prerouting_1.png)
