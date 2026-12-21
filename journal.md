@@ -2,7 +2,7 @@
 This project is a qualifying projuct for [Hack Club Uplink](https://uplink.hackclub.com/). I will be following their [tutorial]() for this project.
 
 # Journal Entries
-## December 19th, 2026 - 2 Hours
+## December 19th, 2026 - 3 Hours
 For this project, I'll be designing a tamagotchi. I'll be giving it a fried egg design, so the screen will be like the yolk and the case will be like the white.
 
 ![sketch](/assets/sketch_1.png)
@@ -26,3 +26,18 @@ Instead of a 0.96" OLED display, I want to use a 1.28" TFT Round Display because
 Let's start drawing!
 
 For the display, I'll have to make my own drawing, footprint, and 3D Model. I'll use this [screen](https://www.aliexpress.us/item/3256811856877476.html) for it's dimming pin and the 4 mounting holes.
+
+## December 20th, 2026 - 3 hours
+
+Today, I finished all of the screen stuff for KiCAD. It took a long time because this was my first time drawing on KiCAD
+
+|Schematic|Footprint|3D Model|
+|---|---|---|
+|dsdsd|sdsdsd|![screenshot](/assets/LCD_3D_1.png)|
+
+Next, I need to pick out the buzzer. The tutorial recommends an active buzzer but I want to use a passive buzzer since you can have different tones instead of just one fixed one. 
+
+I'm kind of worried im straying too far off the tutorial but I'm sure it's fine.
+
+The schematic is already in KiCAD, so I just need to draw the footprint and 3D model
+
