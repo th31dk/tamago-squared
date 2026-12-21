@@ -25,15 +25,15 @@ Instead of a 0.96" OLED display, I want to use a 1.28" TFT Round Display because
 ### Schematic
 Let's start drawing!
 
-For the display, I'll have to make my own drawing, footprint, and 3D Model. I'll use this [screen](https://www.aliexpress.us/item/3256811856877476.html) for it's dimming pin and the 4 mounting holes.
+For the display, I'll have to make my own drawing, footprint, and 3D Model. I'll use this [listing](https://www.aliexpress.us/item/3256811856877476.html) for it's dimming pin and the 4 mounting holes.
 
-## December 20th, 2026 - 3 hours
+## December 20th, 2026 - 5 hours
 
 Today, I finished all of the screen stuff for KiCAD. It took a long time because this was my first time drawing on KiCAD
 
-|Schematic|Footprint|3D Model|
-|---|---|---|
-|dsdsd|sdsdsd|![screenshot](/assets/LCD_3D_1.png)|
+|Schematic                                 |Footprint                                 |3D Model                           |
+|------------------------------------------|------------------------------------------|-----------------------------------|
+|![screenshot](/assets/LCD_schematic_1.png)|![screenshot](/assets/LCD_footprint_1.png)|![screenshot](/assets/LCD_3D_1.png)|
 
 Next, I need to pick out the buzzer. The tutorial recommends an active buzzer but I want to use a passive buzzer since you can have different tones instead of just one fixed one. 
 
@@ -41,3 +41,32 @@ I'm kind of worried im straying too far off the tutorial but I'm sure it's fine.
 
 The schematic is already in KiCAD, so I just need to draw the footprint and 3D model
 
+|Footprint                                    |3D Model                              |
+|---------------------------------------------|--------------------------------------|
+|![screenshot](/assets/buzzer_footprint_1.png)|![screenshot](/assets/buzzer_3D_1.png)|
+
+I'm going to be honest, I'm only like 70% sure this PCB will work because this is my first time doing a lot of this stuff.
+
+Okay, since we're all done with the footprints, symbols, and 3D Models, let's start drawing out where each pin will go. 
+
+The XIAO ESP32 C3 has 14 pins. 3 of which are power pins. There are 2 pads on the bottom which are for the battery. This leaves me with 11 GPIO pins. The tutorial uses a lot less pins than I do since their display uses I2C, while mine uses SPI. According to my current schematic, I need 10 GPIO pins. 
+
+I want to save power by not having the screen on all the time, so I'll make the buttons wake up the ESP32 when pressed. Pins 0-3 support this. I'll assign the buttons to pins 1, 2, and 3 because pin 0 is a boot pin.
+
+Ideally, I'd be able to avoid the boot pins, but I can't because of the limited GPIO.
+
+
+
+|XIAO Pins|Module Pins|Notes|
+|---------|-----------|-----|
+|D0       ||Boot|
+|D1       |Button 1   |
+|D2       |Button 2|
+|D3       |Button 3|
+|D4       ||
+|D5       ||
+|D6       ||
+|D7       ||
+|D8       ||Boot|
+|D9       ||Boot|
+|D10      ||
