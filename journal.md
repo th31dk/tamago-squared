@@ -69,8 +69,27 @@ Ideally, I'd be able to avoid the boot pins, but I can't because of the limited 
 |D9       |LCD CS     |Boot |
 |D10      |LCD SDA    |     |
 
-![schematic]()
+![schematic](/assets/schematic_1.png)
 
-## December 21st, 2026 - 1 hour
-I've laid out all the parts. I would want it to be fairly symme now it's time for routing!
-![PCB](/assets/prerouting_1.png)
+## December 21st, 2026 - 2 hours
+I've laid out all the parts. I would want it to be fairly symmetrical now it's time for routing!
+
+Something unique I did for this PCB was place the buttons in a circle around the center of the screen
+
+It took me a while but I finally finished routing. Unfortunately, I placed some components into weird spots so it made it harder to route efficiently.
+
+|Top|Bottom|
+|---|---|
+|![PCB](/assets/PCB_isometric_1.png)|![PCB](/assets/PCB_isometric_2.png)|
+
+I decided to mount the buzzer on the bottom to save space. I mounted the XIAO to the bottom for the battery placement. I plan to solder two wires to the battery pad and connect it to the battery which will lay underneath the case.
+
+I used a copper pour for the ground to make it a bit easier to route all my components. 
+
+Now that I look at the 3D model, I realize that the screen isnt centered on the PCB so now I have to reroute everything
+
+![PCB](/assets/routed_1.png)
+
+I added my silkscreen signature and I think I'm gonna be wrapping this up because it's 3AM the next day.
+
+Tomorrow, I'll work on the CAD and hopefully submit. I also need to pick the battery, I almost forgot.

@@ -912,27 +912,29 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at -18.542 21.59 0)
+			(property "Reference" "U1"
+				(at 3.4133 -24.13 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left)
 				)
 			)
 			(property "Value" "XIAO-ESP32-C3-SMD"
-				(at -8.382 19.304 0)
+				(at 3.4133 -26.67 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left)
 				)
 			)
-			(property "Footprint" "Seeed_Studio_XIAO_Series:XIAO-ESP32-C3-SMD"
+			(property "Footprint" "Custom Footprints:XIAO-ESP32-C3-DIP"
 				(at -38.608 -24.384 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1177,7 +1179,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin power_out line
 					(at 20.32 0 180)
 					(length 2.54)
 					(name "3V3_OUT"
@@ -2507,83 +2509,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 163.83 90.17 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "09dd1cfc-8c3a-40a1-bbf2-44c3da0d6814")
-		(property "Reference" "#PWR03"
-			(at 163.83 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 163.83 93.98 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 163.83 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 163.83 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 163.83 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "bed41e34-961a-4d95-9d47-47f9919eaa6d")
-		)
-		(instances
-			(project "tamago-squared"
-				(path "/31f8dd90-8e9e-4dd7-91c5-73266cadd0ef"
-					(reference "#PWR03")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 190.5 114.3 0)
 		(unit 1)
 		(body_style 1)
@@ -2593,7 +2518,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "0f350210-6cfe-4257-ac1f-8c227a9821d0")
+		(uuid "0a122161-5e79-40b5-86a8-8cd98b920326")
 		(property "Reference" "#PWR06"
 			(at 190.5 120.65 0)
 			(hide yes)
@@ -2649,7 +2574,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "ee8ffc2c-e62a-49f2-9ed3-19babdbfc022")
+			(uuid "2031c0a8-7c04-40c8-9c8a-44a03986f632")
 		)
 		(instances
 			(project "tamago-squared"
@@ -2882,10 +2807,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "8b0774f2-1a9e-4a00-a355-e02df4d5f675")
+			(uuid "8b0774f2-1a9e-4a00-a355-e02df4d5f676")
 		)
 		(pin "2"
-			(uuid "7bc2d304-2e25-471f-a74a-6e04f2f2f7a4")
+			(uuid "7bc2d304-2e25-471f-a74a-6e04f2f2f7a5")
 		)
 		(instances
 			(project "tamago-squared"
@@ -3874,6 +3799,84 @@
 			(project "tamago-squared"
 				(path "/31f8dd90-8e9e-4dd7-91c5-73266cadd0ef"
 					(reference "#PWR02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 163.83 90.17 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cae48ab6-f8db-441c-b7ff-d9e833ab8e20")
+		(property "Reference" "#PWR03"
+			(at 163.83 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 163.83 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 163.83 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 163.83 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 163.83 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "63388578-e8cf-40f0-b69a-0810d9807ca7")
+		)
+		(instances
+			(project "tamago-squared"
+				(path "/31f8dd90-8e9e-4dd7-91c5-73266cadd0ef"
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
