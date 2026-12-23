@@ -93,3 +93,20 @@ Now that I look at the 3D model, I realize that the screen isnt centered on the 
 I added my silkscreen signature and I think I'm gonna be wrapping this up because it's 3AM the next day.
 
 Tomorrow, I'll work on the CAD and hopefully submit. I also need to pick the battery, I almost forgot.
+
+## December 22nd, 2026
+Today, I got started on the CAD. I started by sketching out the imporant features that I will need to design around, specifically the screen.
+
+![CAD](/assets/CAD_sketch_1.png)
+
+I realized that doing a fried egg type of case would make it insanely bulky, so I'll be doing a boiled egg sliced in half.
+
+I just realized that the USB port will be buried 3cm in from the edge of the case. I think I'll do a negative offset from my current sketch and import it into KiCAD, then we'll reroute.
+
+![CAD](/assets/CAD_sketch_2.png)
+
+I exported it as a DXF and imported it into KiCAD
+
+![PCB](/assets/PCB_outline_1.png)
+
+yes i love PCB design so much!!!
