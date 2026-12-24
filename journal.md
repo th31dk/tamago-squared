@@ -110,3 +110,14 @@ I exported it as a DXF and imported it into KiCAD
 ![PCB](/assets/PCB_outline_1.png)
 
 yes i love PCB design so much!!!
+
+## December 23rd, 2026 - 1.5 hours
+Okay, I finally rerouted everything. I also made all the routing look a lot better, which I'm pretty proud of.
+![PCB](/assets/routed_2.png)
+
+I got started on the CAD. I added a hole where the speaker will sit so that it will sound better
+![CAD](/assets/case_1.png)
+
+While modeling the holes, I found out that my footprint was designed a little off. 
+
+It's getting kind of late, so I'll continue tomorrow.
